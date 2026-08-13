@@ -1,0 +1,21 @@
+patient_id,department,diagnosis,age,stay_days,blood_pressure,num_prev_visits
+1,Cardiology,Chronic,67,12,155,5
+2,General Medicine,Acute,34,3,120,1
+3,Orthopedics,Injury,45,7,118,0
+4,Cardiology,Chronic,72,15,162,7
+5,General Medicine,Acute,28,2,115,0
+6,Orthopedics,Injury,55,9,130,2
+7,Cardiology,Chronic,80,31,178,9
+8,General Medicine,Acute,41,4,122,1
+9,Orthopedics,Injury,38,6,112,0
+10,Cardiology,Chronic,65,11,148,4
+11,General Medicine,Chronic,58,8,138,3
+12,Orthopedics,Injury,29,5,108,0
+13,Cardiology,Acute,52,6,135,2
+14,General Medicine,Acute,47,3,119,1
+15,Orthopedics,Chronic,61,10,142,4
+16,Cardiology,Chronic,75,14,160,6
+17,General Medicine,Acute,33,2,113,0
+18,Orthopedics,Injury,44,7,125,1
+19,Cardiology,Chronic,69,13,152,5
+20,General Medicine,Chronic,62,9,140,3

@@ -1,0 +1,266 @@
+student_id,school_code,subject,governorate,score,studied_hours,pass_fail
+54118,SCH_108,Math,Sharqia,42.1,4.7,fail
+89840,SCH_116,English,Qena,,16.6,pass
+38221,SCH_103,Math,Gharbia,71.7,20.8,pass
+97841,SCH_115,Arabic,Alexandria,120.0,25.0,fail
+76237,SCH_102,Science,Alexandria,90.2,2.7,pass
+57400,SCH_103,English,Minya,38.2,,fail
+89131,SCH_105,English,Ismailia,65.0,21.0,
+79352,SCH_105,Science,Luxor,56.5,19.0,pass
+83579,SCH_119,Science,Asyut,65.1,24.0,pass
+38221,SCH_108,English,Beheira,,22.6,pass
+52504,SCH_103,History,Asyut,105.0,20.7,fail
+93886,SCH_103,English,Giza,62.2,2.9,pass
+44718,SCH_104,History,Aswan,-5.0,10.8,fail
+52504,SCH_103,History,Asyut,105.0,20.7,fail
+24371,SCH_118,Math,Qena,,10.3,fail
+76784,SCH_107,Math,Sharqia,61.6,22.6,pass
+84341,,Arabic,Gharbia,73.3,21.0,pass
+57052,SCH_115,Math,Luxor,80.4,24.3,
+22156,SCH_103,English,Beheira,78.5,16.6,pass
+42325,SCH_118,English,Sohag,83.4,,pass
+99353,SCH_113,English,Cairo,50.9,10.4,pass
+59823,SCH_117,History,Luxor,95.0,19.1,pass
+95181,SCH_114,Arabic,Giza,-5.0,16.3,fail
+87236,SCH_116,History,Ismailia,120.0,14.8,fail
+79352,SCH_105,History,Alexandria,57.9,18.2,
+65333,SCH_120,Arabic,Qalyubia,50.7,9.7,pass
+75435,SCH_109,Math,Suez,120.0,2.3,
+88104,SCH_112,Math,Qena,,23.8,pass
+58520,SCH_115,Math,Aswan,79.0,23.6,pass
+22280,SCH_119,History,Ismailia,38.6,9.5,fail
+91070,SCH_102,History,Ismailia,52.0,2.2,pass
+45382,SCH_108,Math,Giza,96.5,5.8,pass
+93227,SCH_107,Science,Fayoum,89.9,10.9,pass
+81482,SCH_115,Math,Asyut,38.1,19.5,fail
+65333,SCH_104,Math,Suez,55.3,15.2,pass
+80010,SCH_112,English,Beheira,46.1,18.3,fail
+38893,SCH_119,Arabic,Sharqia,120.0,9.1,fail
+88907,SCH_115,History,Qalyubia,99.9,21.1,pass
+89131,SCH_120,History,Minya,88.4,8.3,pass
+15695,SCH_105,English,Port Said,33.9,4.0,fail
+23434,SCH_116,History,Minya,,6.9,
+99593,,Math,Sohag,47.5,3.5,
+44973,SCH_118,Arabic,Qena,67.1,11.9,pass
+14207,SCH_111,Math,Suez,42.7,6.1,
+86622,SCH_107,Arabic,Beni Suef,,8.7,pass
+95181,SCH_108,Science,Luxor,45.0,,
+16006,SCH_109,English,Dakahlia,80.6,22.2,pass
+44438,SCH_101,Math,Suez,59.8,3.6,pass
+80284,SCH_103,Science,Luxor,83.1,17.6,pass
+30969,SCH_115,Arabic,Gharbia,60.5,20.5,pass
+82512,SCH_114,History,Sharqia,46.6,4.9,fail
+64987,SCH_103,History,Dakahlia,39.3,9.4,fail
+23238,SCH_111,Arabic,Beni Suef,,1.2,fail
+89131,SCH_105,English,Ismailia,65.0,21.0,pass
+30379,SCH_108,English,Cairo,70.1,12.2,pass
+80644,SCH_110,English,Ismailia,64.1,5.6,pass
+99192,SCH_113,English,Aswan,71.2,11.3,pass
+44993,SCH_109,History,Giza,35.2,12.1,fail
+69429,SCH_120,History,Suez,87.8,15.2,
+70142,SCH_104,Math,Ismailia,45.1,11.8,fail
+80010,SCH_118,English,Asyut,92.1,12.7,
+81482,SCH_102,Arabic,Minya,,21.5,pass
+83563,SCH_102,Science,Gharbia,33.5,3.0,fail
+94939,SCH_111,Arabic,Cairo,40.0,,fail
+39256,SCH_120,Science,Monufia,76.9,14.5,pass
+44993,SCH_120,History,Alexandria,41.8,23.6,fail
+71348,SCH_115,Science,Suez,82.6,21.2,pass
+65392,SCH_116,Math,Cairo,62.9,11.6,pass
+88172,SCH_101,History,Minya,37.3,22.1,fail
+26361,SCH_113,Arabic,Beheira,97.7,7.7,pass
+65392,SCH_119,Science,Alexandria,68.8,15.1,pass
+46463,SCH_117,History,Dakahlia,,18.5,
+22156,SCH_110,Science,Gharbia,79.7,9.3,pass
+54597,SCH_120,English,Sharqia,88.2,19.5,
+89131,SCH_103,History,Qena,,22.9,fail
+46421,SCH_103,Arabic,Luxor,85.1,7.4,pass
+10851,SCH_105,English,Minya,49.1,21.0,fail
+31319,SCH_115,Science,Ismailia,97.6,19.8,pass
+80644,SCH_112,History,Luxor,80.9,22.2,pass
+19358,SCH_110,History,Qena,,7.1,
+64987,SCH_116,History,Luxor,49.6,17.6,fail
+92397,SCH_109,Math,Gharbia,68.6,4.8,pass
+88907,SCH_106,English,Aswan,83.2,11.8,pass
+42325,,Arabic,Beni Suef,49.2,24.5,fail
+19116,SCH_111,Science,Beni Suef,-5.0,24.7,fail
+91070,SCH_115,Arabic,Sohag,72.5,19.0,pass
+24371,SCH_120,Science,Sharqia,41.3,23.9,fail
+93227,SCH_108,Math,Beheira,47.1,,fail
+30926,SCH_115,Arabic,Beheira,87.6,23.6,
+88172,SCH_114,Science,Dakahlia,39.7,7.0,fail
+85674,SCH_113,History,Sohag,57.6,7.3,pass
+30969,SCH_110,Math,Beheira,96.9,7.6,pass
+65392,SCH_117,Math,Luxor,31.3,8.4,fail
+83563,SCH_106,Arabic,Aswan,40.3,11.5,fail
+68878,SCH_114,Arabic,Aswan,60.5,18.6,pass
+81482,SCH_110,English,Qalyubia,,4.3,pass
+70589,SCH_107,Arabic,Port Said,93.4,21.3,pass
+57400,SCH_115,Arabic,Cairo,57.8,10.0,pass
+11504,SCH_120,Arabic,Asyut,34.8,11.6,fail
+60019,SCH_102,History,Alexandria,,7.9,
+70142,SCH_120,Science,Ismailia,37.2,8.9,fail
+28131,SCH_103,History,Sharqia,63.3,14.2,pass
+93320,SCH_117,English,Monufia,35.4,7.9,fail
+91070,SCH_115,English,Monufia,37.0,17.5,fail
+40495,SCH_105,Math,Alexandria,45.1,11.1,fail
+30926,SCH_115,Arabic,Beheira,87.6,23.6,
+32431,SCH_107,English,Asyut,,7.7,pass
+66155,SCH_110,History,Gharbia,96.2,24.7,
+44993,SCH_101,History,Sharqia,98.2,14.3,pass
+97841,SCH_106,Science,Sohag,,5.8,
+57819,SCH_119,Science,Luxor,98.2,20.6,pass
+59823,SCH_106,English,Ismailia,69.3,3.7,pass
+70142,SCH_112,English,Luxor,81.0,17.2,
+44671,SCH_114,Math,Gharbia,53.3,23.3,pass
+59823,SCH_104,Math,Ismailia,49.7,6.1,fail
+87397,SCH_114,Math,Port Said,67.7,18.3,pass
+30379,SCH_104,Math,Minya,32.3,9.8,
+46048,SCH_118,English,Alexandria,88.9,3.7,pass
+66155,SCH_110,History,Gharbia,96.2,24.7,pass
+80381,SCH_120,Math,Beni Suef,76.0,14.6,pass
+83563,SCH_102,Science,Gharbia,33.5,,fail
+51245,SCH_115,History,Suez,46.2,18.0,fail
+24371,SCH_113,English,Fayoum,85.4,22.5,pass
+97841,SCH_114,Arabic,Aswan,,10.2,fail
+51347,SCH_116,English,Monufia,78.1,22.4,
+93810,SCH_110,Arabic,Fayoum,,,pass
+60019,SCH_109,Science,Qalyubia,31.8,1.4,fail
+59615,SCH_114,Math,Ismailia,40.4,7.4,
+59735,SCH_113,Science,Sohag,37.4,6.8,fail
+28301,SCH_103,Arabic,Sohag,68.5,8.0,pass
+19358,SCH_114,History,Port Said,,5.6,pass
+30379,SCH_116,English,Beni Suef,-5.0,1.5,fail
+17331,SCH_109,Math,Sohag,54.1,18.6,pass
+40495,SCH_108,Arabic,Minya,88.4,17.9,pass
+24371,SCH_120,Science,Sharqia,41.3,23.9,fail
+99733,SCH_112,English,Fayoum,-5.0,17.3,fail
+70589,SCH_104,Arabic,Luxor,30.2,18.3,fail
+80284,,Arabic,Giza,53.2,4.0,pass
+99353,SCH_119,Math,Beheira,83.4,5.2,pass
+64987,SCH_117,History,Port Said,105.0,22.0,fail
+23396,SCH_111,Math,Fayoum,94.2,8.4,pass
+16175,SCH_118,English,Aswan,32.8,11.4,fail
+47930,SCH_109,Science,Qalyubia,32.7,12.3,fail
+75435,SCH_118,History,Beni Suef,64.2,7.6,pass
+18675,SCH_110,Arabic,Monufia,41.8,13.3,fail
+99593,SCH_102,Science,Qena,33.8,5.9,fail
+99353,SCH_116,Science,Suez,43.3,3.3,fail
+86484,SCH_108,English,Ismailia,43.3,15.4,
+44438,SCH_102,Arabic,Dakahlia,-5.0,22.3,fail
+88172,SCH_101,History,Minya,37.3,22.1,fail
+28301,SCH_114,English,Beni Suef,49.1,19.1,fail
+99593,SCH_108,Math,Monufia,96.3,3.1,pass
+57052,SCH_110,Math,Giza,,,fail
+23396,SCH_118,Math,Sohag,40.4,4.1,fail
+83563,SCH_103,English,Qalyubia,56.1,4.1,
+92397,SCH_111,English,Dakahlia,39.6,2.9,fail
+68878,SCH_108,English,Cairo,96.0,8.9,pass
+28131,SCH_101,English,Asyut,85.9,18.4,pass
+38746,SCH_110,Arabic,Qalyubia,35.3,19.1,fail
+38746,SCH_104,Science,Qena,70.2,24.8,pass
+75435,SCH_108,Science,Asyut,80.5,5.6,
+91070,SCH_105,History,Beni Suef,37.8,7.9,fail
+46463,SCH_106,Arabic,Qalyubia,95.0,14.8,pass
+38221,SCH_110,English,Cairo,46.8,11.0,
+28289,SCH_103,English,Sharqia,42.7,7.2,fail
+30926,SCH_110,History,Minya,52.8,17.7,pass
+38785,SCH_103,English,Qalyubia,71.2,13.6,pass
+35203,SCH_114,Arabic,Aswan,81.1,8.5,pass
+44671,SCH_119,Arabic,Giza,60.4,18.5,pass
+70142,SCH_105,Science,Port Said,77.7,5.3,pass
+28301,SCH_103,Math,Asyut,34.6,7.6,fail
+19358,SCH_109,Science,Asyut,57.7,17.1,pass
+42087,SCH_105,Science,Giza,88.1,17.7,
+38746,SCH_112,History,Qalyubia,66.1,4.0,pass
+80381,SCH_112,English,Ismailia,59.8,18.9,pass
+30033,SCH_113,History,Asyut,38.1,24.3,fail
+52504,SCH_112,English,Alexandria,67.1,10.6,
+48427,SCH_114,History,Beni Suef,62.5,11.6,pass
+80644,SCH_103,Science,Beheira,73.8,,pass
+57819,SCH_108,Math,Cairo,64.9,10.3,pass
+22156,SCH_116,Science,Qalyubia,68.9,3.8,pass
+59615,SCH_112,English,Alexandria,94.5,16.0,pass
+80644,SCH_103,Science,Beni Suef,,9.0,fail
+83579,SCH_104,Arabic,Alexandria,42.1,6.9,fail
+88172,SCH_101,History,Asyut,37.8,9.7,
+92240,SCH_101,History,Aswan,43.1,9.7,fail
+42953,SCH_108,Math,Aswan,62.5,13.7,
+54597,SCH_103,Arabic,Asyut,42.3,4.2,fail
+59797,SCH_116,History,Aswan,51.6,1.6,
+83563,SCH_117,Arabic,Alexandria,68.1,19.9,pass
+44438,,Arabic,Dakahlia,-5.0,22.3,fail
+42087,SCH_103,Science,Minya,43.9,1.6,fail
+42953,SCH_101,History,Beheira,105.0,17.9,fail
+76784,SCH_115,Math,Alexandria,58.3,6.8,pass
+82512,SCH_114,History,Sharqia,46.6,4.9,fail
+13905,SCH_103,English,Sohag,82.5,4.8,pass
+20328,SCH_110,English,Sohag,66.2,3.9,pass
+92397,SCH_105,Arabic,Minya,30.5,18.9,fail
+26361,SCH_112,History,Aswan,49.7,10.2,fail
+82512,,Arabic,Beheira,45.0,15.7,fail
+86484,SCH_108,English,Ismailia,,15.4,fail
+99166,SCH_120,Math,Beni Suef,36.9,19.3,fail
+19358,SCH_104,History,Gharbia,,7.6,pass
+84341,SCH_110,English,Alexandria,41.1,11.0,fail
+45093,SCH_117,English,Monufia,54.7,2.2,pass
+47930,SCH_104,History,Luxor,85.4,6.4,pass
+85674,SCH_103,Arabic,Cairo,46.1,6.3,fail
+64987,SCH_102,English,Asyut,37.6,5.6,fail
+82357,SCH_114,English,Fayoum,,22.1,fail
+57447,SCH_117,English,Luxor,35.2,24.3,fail
+57400,SCH_107,History,Beheira,80.5,16.8,pass
+22280,SCH_106,English,Cairo,48.6,19.8,fail
+70589,SCH_106,Arabic,Minya,84.4,14.6,pass
+44993,SCH_120,Math,Fayoum,54.3,,
+22156,SCH_106,History,Beni Suef,94.7,2.0,pass
+60019,SCH_112,History,Port Said,88.1,7.2,pass
+37460,SCH_110,English,Beni Suef,41.7,11.7,fail
+44438,SCH_101,Math,Suez,59.8,3.6,pass
+66155,SCH_105,History,Ismailia,,15.2,fail
+82512,SCH_120,Arabic,Aswan,80.3,13.1,pass
+28131,SCH_104,Math,Beni Suef,79.7,8.5,pass
+39871,SCH_116,History,Alexandria,92.0,,pass
+23434,SCH_105,History,Aswan,,6.7,fail
+19358,SCH_119,English,Fayoum,74.8,7.9,pass
+99733,SCH_112,English,Fayoum,-5.0,17.3,fail
+80010,SCH_104,History,Qena,80.7,16.8,pass
+60432,SCH_115,Science,Luxor,62.4,22.0,pass
+44993,SCH_104,Math,Monufia,85.6,12.0,pass
+23434,SCH_103,Math,Fayoum,44.8,14.7,
+21915,SCH_116,Arabic,Port Said,35.8,11.2,fail
+46463,SCH_112,English,Qalyubia,77.5,12.7,pass
+22156,SCH_107,Math,Luxor,68.0,11.0,pass
+52504,SCH_114,English,Aswan,57.1,24.4,pass
+92397,SCH_117,English,Gharbia,49.9,16.9,fail
+99353,SCH_102,Science,Sharqia,96.4,3.0,pass
+30926,SCH_109,English,Monufia,33.5,23.7,fail
+40495,SCH_120,Math,Monufia,95.9,14.7,pass
+69429,SCH_111,Arabic,Ismailia,40.6,10.2,fail
+51347,SCH_103,Arabic,Monufia,-5.0,21.1,fail
+61856,SCH_102,Arabic,Beni Suef,37.3,13.2,fail
+19358,SCH_110,History,Qena,68.0,7.1,pass
+44718,SCH_115,History,Port Said,55.5,23.0,pass
+45093,SCH_105,History,Alexandria,,20.0,
+37460,SCH_101,English,Beheira,120.0,19.7,fail
+20328,SCH_115,Arabic,Minya,91.0,6.4,pass
+19358,SCH_109,Arabic,Sharqia,63.2,3.2,pass
+76237,SCH_115,English,Port Said,91.5,19.7,pass
+60019,SCH_102,History,Alexandria,77.9,7.9,pass
+59823,SCH_117,Science,Port Said,90.9,8.2,pass
+68878,SCH_114,Science,Gharbia,78.7,12.1,pass
+16006,SCH_119,Arabic,Cairo,33.7,18.8,fail
+65302,SCH_120,English,Minya,46.1,20.2,
+83579,SCH_117,Science,Beni Suef,120.0,13.5,fail
+80010,SCH_114,English,Minya,58.0,19.3,pass
+93227,SCH_120,Arabic,Cairo,,21.1,pass
+23396,SCH_116,Math,Sharqia,71.3,21.9,pass
+70217,SCH_102,Arabic,Suez,34.6,12.8,fail
+89131,SCH_115,English,Gharbia,34.4,19.6,fail
+35203,SCH_103,English,Qalyubia,79.3,3.4,pass
+45382,SCH_108,Math,Giza,96.5,5.8,
+57447,SCH_117,History,Gharbia,65.5,21.4,pass
+62581,SCH_114,Arabic,Beni Suef,,,pass
+40021,SCH_113,Science,Alexandria,88.1,6.8,pass
+21915,SCH_115,Math,Dakahlia,39.2,7.9,fail
+95181,SCH_116,Arabic,Luxor,76.9,21.6,pass
